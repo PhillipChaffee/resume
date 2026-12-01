@@ -4,9 +4,8 @@
     "name": "Phillip Chaffee",
     "label": "Founding Software Engineer",
     "email": "phillipdensmorechaffee@gmail.com",
-    "phone": "443-553-5272",
     "url": "",
-    "summary": "Software engineer interested in neural networks and humans, music and dance. Likes working on and reading about neural network training optimization, and how networks get used in the application layer and in everyday human hands. At Sela AI, built the runtime, orchestration, and testing that AI agents run on.",
+    "summary": "",
     "location": {
       "countryCode": "US",
       "city": "San Francisco"
@@ -31,15 +30,13 @@
       "startDate": "2025-02",
       "tech": ["Python", "Django", "FastAPI", "PostgreSQL", "Redis", "RabbitMQ", "Celery", "AWS", "Docker", "Kubernetes", "Helm", "Twilio", "Pipecat", "gRPC", "Terraform", "Statsig"],
       "highlights": [
-        "Lead Sela’s agent orchestration service for real-time LLM calls. Replaced 30-minute deployment sleeps with graceful draining so in-flight calls could finish.",
-        "Designed Sela’s warm-transfer state machine with atomic Redis transitions, powering 340,000 transfers across 59 companies at a 70% connect rate.",
-        "Refactored the agent state machine around a call-scoped runtime, replacing seven-field state copies with a single active-state pointer.",
-        "Removed 100–160ms of per-call S3 setup from the event loop and moved ~300ms audio decoding to worker threads.",
-        "Migrated backend autoscaling from CPU HPA to demand-driven KEDA, cutting the always-on replica floor from 40 to 20.",
-        "Built a hermetic end-to-end test platform that mocked four external providers, enabled credential-free cloud runs, and cut runtime from ~7 to ~3.5 minutes.",
-        "Built the cross-service context monorepo and agent workflows that standardized AI-assisted engineering from research through review."
+        "Main engineer working on our live call agent harness. Added multiple features used in production like warm transfer and others used to steer the agent in propietary deterministic ways.",
+        "Led our metrics work setting up Grafana, Prometheus, etc. Deisnged and implemented the metrics we use to measure system health, agent performance, and enable proactive scaling.",
+        "Designed and implemented the E2E tests we use to enable CD with relative safety. This took us from multiple monthly production outages to almost none.",
+        "Set up and designed the LLM workflows and context repository the team uses to ship quality code at speed.",
+        "Designed and oversaw the initial implementation of our custom in house agent evaluation framework."
       ],
-      "summary": "Contracted in 2024, then joined full-time in February 2025.",
+      "summary": "First employee and engineer.",
       "location": "San Francisco"
     },
     {
