@@ -119,10 +119,40 @@
   "references": [],
   "projects": [
     {
-      "name": "Nand 2 Tetris",
-      "startDate": "2015",
-      "description": "Built a virtual 16-bit Von-Neumann computer from N-And logic gates.",
-      "url": "https://github.com/PhillipChaffee/n2t"
+      "name": "personal-ai-setup",
+      "startDate": "2026",
+      "description": "Private AI chat and cloud coding agents on a self-hosted server, with encrypted chat history and access over Tailscale.",
+      "url": "https://github.com/PhillipChaffee/personal-ai-setup"
+    },
+    {
+      "name": "goose-phone-app",
+      "startDate": "2026",
+      "description": "iPhone and Android app, written in Rust, for chatting with the open-source Goose AI agent running on your own server.",
+      "url": "https://github.com/PhillipChaffee/goose-phone-app"
+    },
+    {
+      "name": "skill-evals",
+      "startDate": "2026",
+      "description": "CLI that runs agent skills in real coding agents, checks what the agent does, and compares versions to catch regressions.",
+      "url": "https://github.com/PhillipChaffee/skill-evals"
+    },
+    {
+      "name": "magic",
+      "startDate": "2026",
+      "description": "Plugin of reusable skills that coding agents use to explore code, fix bugs, and review pull requests.",
+      "url": "https://github.com/PhillipChaffee/magic"
+    },
+    {
+      "name": "md-viewer",
+      "startDate": "2026",
+      "description": "Native desktop Markdown reader written in Rust, with themes, LaTeX math, Mermaid diagrams, and live reload.",
+      "url": "https://github.com/PhillipChaffee/md-viewer"
+    },
+    {
+      "name": "full-lint",
+      "startDate": "2026",
+      "description": "Strict lint, documentation, complexity, and coverage gates that can be added to a Rust repository with one command, with templates for six other languages.",
+      "url": "https://github.com/PhillipChaffee/full-lint"
     }
   ],
   "meta": {
