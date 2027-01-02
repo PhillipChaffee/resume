@@ -30,8 +30,8 @@
       "startDate": "2025-02",
       "tech": ["Python", "Django", "FastAPI", "PostgreSQL", "Redis", "RabbitMQ", "Celery", "AWS", "Docker", "Kubernetes", "Helm", "Twilio", "Pipecat", "gRPC", "Terraform", "Statsig"],
       "highlights": [
-        "Main engineer working on our live call agent harness. Added multiple features used in production like warm transfer and others used to steer the agent in propietary deterministic ways.",
-        "Led our metrics work setting up Grafana, Prometheus, etc. Deisnged and implemented the metrics we use to measure system health, agent performance, and enable proactive scaling.",
+        "Main engineer working on our live call agent harness. Added multiple features used in production like warm transfer and others used to steer the agent in proprietary deterministic ways.",
+        "Led our metrics work setting up Grafana, Prometheus, etc. Designed and implemented the metrics we use to measure system health, agent performance, and enable proactive scaling.",
         "Designed and implemented the E2E tests we use to enable CD with relative safety. This took us from multiple monthly production outages to almost none.",
         "Set up and designed the LLM workflows and context repository the team uses to ship quality code at speed.",
         "Designed and oversaw the initial implementation of our custom in house agent evaluation framework."
@@ -94,24 +94,28 @@
   "publications": [],
   "skills": [
     {
-      "name": "Backend",
-      "keywords": ["Python", "Django", "FastAPI", "Node.js/Typescript", "C#", "Ruby", "Celery", "RabbitMQ", "Pipecat", "Twilio", "gRPC"]
+      "name": "AI Engineering",
+      "keywords": ["Voice agents", "Agent harnesses", "LLM evals", "LLM-as-judge", "Agent skills", "MCP", "Pipecat", "Twilio"]
     },
     {
-      "name": "Data",
-      "keywords": ["PostgreSQL", "Redis", "SQL", "NoSQL"]
+      "name": "Languages",
+      "keywords": ["Python", "TypeScript", "Rust", "C#", "Ruby", "SQL"]
     },
     {
-      "name": "Frontend",
-      "keywords": ["React", "Angular"]
+      "name": "Backend & Data",
+      "keywords": ["Django", "FastAPI", "Node.js", "Rails", ".NET Core", "Celery", "RabbitMQ", "gRPC", "PostgreSQL", "Redis"]
     },
     {
       "name": "Infrastructure",
-      "keywords": ["AWS", "Docker", "Kubernetes", "Helm", "Git", "Linux", "Terraform", "Statsig", "MCP"]
+      "keywords": ["AWS", "Docker", "Kubernetes", "Helm", "Terraform", "CI/CD", "Statsig"]
     },
     {
       "name": "Observability",
       "keywords": ["Grafana", "Prometheus", "Loki", "Tempo", "Sentry"]
+    },
+    {
+      "name": "Frontend",
+      "keywords": ["React", "Angular"]
     }
   ],
   "languages": [],
@@ -133,13 +137,13 @@
     {
       "name": "skill-evals",
       "startDate": "2026",
-      "description": "CLI that runs agent skills in real coding agents, checks what the agent does, and compares versions to catch regressions.",
+      "description": "Build automated evaluation suites with code-based and LLM-as-judge graders.",
       "url": "https://github.com/PhillipChaffee/skill-evals"
     },
     {
       "name": "magic",
       "startDate": "2026",
-      "description": "Plugin of reusable skills that coding agents use to explore code, fix bugs, and review pull requests.",
+      "description": "My AI engineering kit. Install as a plugin for most coding harnesses.",
       "url": "https://github.com/PhillipChaffee/magic"
     },
     {
@@ -151,7 +155,7 @@
     {
       "name": "full-lint",
       "startDate": "2026",
-      "description": "Strict lint, documentation, complexity, and coverage gates that can be added to a Rust repository with one command, with templates for six other languages.",
+      "description": "Strict lint, formatting, documentation, and test coverage gates for Rust, Python, TypeScript, Go, Swift, Kotlin, and shell projects.",
       "url": "https://github.com/PhillipChaffee/full-lint"
     }
   ],
