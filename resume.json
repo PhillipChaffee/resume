@@ -30,8 +30,8 @@
       "startDate": "2025-02",
       "tech": ["Python", "Django", "FastAPI", "PostgreSQL", "Redis", "RabbitMQ", "Celery", "AWS", "Docker", "Kubernetes", "Helm", "Twilio", "Pipecat", "gRPC", "Terraform", "Statsig"],
       "highlights": [
-        "Main engineer working on our live call agent harness. Added multiple features used in production like warm transfer and others used to steer the agent in propietary deterministic ways.",
-        "Led our metrics work setting up Grafana, Prometheus, etc. Deisnged and implemented the metrics we use to measure system health, agent performance, and enable proactive scaling.",
+        "Main engineer working on our live call agent harness. Added multiple features used in production like warm transfer and others used to steer the agent in proprietary deterministic ways.",
+        "Led our metrics work setting up Grafana, Prometheus, etc. Designed and implemented the metrics we use to measure system health, agent performance, and enable proactive scaling.",
         "Designed and implemented the E2E tests we use to enable CD with relative safety. This took us from multiple monthly production outages to almost none.",
         "Set up and designed the LLM workflows and context repository the team uses to ship quality code at speed.",
         "Designed and oversaw the initial implementation of our custom in house agent evaluation framework."
