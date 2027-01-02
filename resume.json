@@ -139,7 +139,7 @@
     {
       "name": "magic",
       "startDate": "2026",
-      "description": "Plugin of reusable skills that coding agents use to explore code, fix bugs, and review pull requests.",
+      "description": "My AI engineering kit. Install as a plugin for most coding harnesses.",
       "url": "https://github.com/PhillipChaffee/magic"
     },
     {
