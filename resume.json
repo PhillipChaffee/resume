@@ -133,7 +133,7 @@
     {
       "name": "skill-evals",
       "startDate": "2026",
-      "description": "CLI that runs agent skills in real coding agents, checks what the agent does, and compares versions to catch regressions.",
+      "description": "Build automated evaluation suites with code-based and LLM-as-judge graders.",
       "url": "https://github.com/PhillipChaffee/skill-evals"
     },
     {
