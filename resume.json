@@ -94,24 +94,28 @@
   "publications": [],
   "skills": [
     {
-      "name": "Backend",
-      "keywords": ["Python", "Django", "FastAPI", "Node.js/Typescript", "C#", "Ruby", "Celery", "RabbitMQ", "Pipecat", "Twilio", "gRPC"]
+      "name": "AI Engineering",
+      "keywords": ["Voice agents", "Agent harnesses", "LLM evals", "LLM-as-judge", "Agent skills", "MCP", "Pipecat", "Twilio"]
     },
     {
-      "name": "Data",
-      "keywords": ["PostgreSQL", "Redis", "SQL", "NoSQL"]
+      "name": "Languages",
+      "keywords": ["Python", "TypeScript", "Rust", "C#", "Ruby", "SQL"]
     },
     {
-      "name": "Frontend",
-      "keywords": ["React", "Angular"]
+      "name": "Backend & Data",
+      "keywords": ["Django", "FastAPI", "Node.js", "Rails", ".NET Core", "Celery", "RabbitMQ", "gRPC", "PostgreSQL", "Redis"]
     },
     {
       "name": "Infrastructure",
-      "keywords": ["AWS", "Docker", "Kubernetes", "Helm", "Git", "Linux", "Terraform", "Statsig", "MCP"]
+      "keywords": ["AWS", "Docker", "Kubernetes", "Helm", "Terraform", "CI/CD", "Statsig"]
     },
     {
       "name": "Observability",
       "keywords": ["Grafana", "Prometheus", "Loki", "Tempo", "Sentry"]
+    },
+    {
+      "name": "Frontend",
+      "keywords": ["React", "Angular"]
     }
   ],
   "languages": [],
