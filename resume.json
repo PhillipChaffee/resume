@@ -151,7 +151,7 @@
     {
       "name": "full-lint",
       "startDate": "2026",
-      "description": "Strict lint, documentation, complexity, and coverage gates that can be added to a Rust repository with one command, with templates for six other languages.",
+      "description": "Strict lint, formatting, documentation, and test coverage gates for Rust, Python, TypeScript, Go, Swift, Kotlin, and shell projects.",
       "url": "https://github.com/PhillipChaffee/full-lint"
     }
   ],
