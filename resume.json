@@ -17,7 +17,7 @@
         "url": "https://www.linkedin.com/in/phillipdensmorechaffee/"
       },
       {
-        "network": "Github",
+        "network": "GitHub",
         "username": "phillipchaffee",
         "url": "https://github.com/phillipchaffee"
       }
@@ -30,11 +30,11 @@
       "startDate": "2025-02",
       "tech": ["Python", "Django", "FastAPI", "PostgreSQL", "Redis", "RabbitMQ", "Celery", "AWS", "Docker", "Kubernetes", "Helm", "Twilio", "Pipecat", "gRPC", "Terraform", "Statsig"],
       "highlights": [
-        "Main engineer working on our live call agent harness. Added multiple features used in production like warm transfer and others used to steer the agent in proprietary deterministic ways.",
-        "Led our metrics work setting up Grafana, Prometheus, etc. Designed and implemented the metrics we use to measure system health, agent performance, and enable proactive scaling.",
-        "Designed and implemented the E2E tests we use to enable CD with relative safety. This took us from multiple monthly production outages to almost none.",
+        "Main engineer working on our live call agent harness. Added multiple production features, including warm transfer and proprietary ways to steer the agent deterministically.",
+        "Led our metrics work, setting up Grafana, Prometheus, etc. Designed and implemented the metrics we use to measure system health and agent performance and to enable proactive scaling.",
+        "Designed and implemented the E2E tests that enable our continuous deployment, cutting production outages from multiple per month to almost none.",
         "Set up and designed the LLM workflows and context repository the team uses to ship quality code at speed.",
-        "Designed and oversaw the initial implementation of our custom in house agent evaluation framework."
+        "Designed and oversaw the initial implementation of our custom in-house agent evaluation framework."
       ],
       "summary": "First employee and engineer.",
       "location": "San Francisco"
@@ -45,8 +45,8 @@
       "startDate": "2021",
       "endDate": "2023",
       "tech": ["Rails", "React", "Node.js", "Python", "AWS", "PostgreSQL", "Redis"],
-      "highlights": ["Redesigned the transcription data pipeline, reducing cost by 90% and bringing cost per audio minute from $.20 to $.02.", "Architected a call audio integration API and a microservice for text-audio alignment.", "Implemented SAML SSO allowing customers to authenticate using their own identity provider. Used by 20% of clients.", "Fulfilled on-call duties, resolving 5+ production issues each month.", "Wrote a <a href='https://www.npmjs.com/package/assemblyai-v2-node-sdk'>Typescript SDK</a> for the AssemblyAI API."],
-      "summary": "Led engineering ceremonies and collaborated with senior engineers on new architecture including API design, microservice development, and an overhaul of the transcription platform.",
+      "highlights": ["Redesigned the transcription data pipeline, reducing cost by 90% and bringing cost per audio minute from $0.20 to $0.02.", "Architected a call audio integration API and a microservice for text-audio alignment.", "Implemented SAML SSO, allowing customers to authenticate using their own identity provider. Used by 20% of clients.", "Fulfilled on-call duties, resolving 5+ production issues each month.", "Wrote a <a href='https://www.npmjs.com/package/assemblyai-v2-node-sdk'>TypeScript SDK</a> for the AssemblyAI API."],
+      "summary": "Led engineering ceremonies and collaborated with senior engineers on new architecture, including API design, microservice development, and an overhaul of the transcription platform.",
       "location": "San Francisco Bay Area"
     },
     {
@@ -55,7 +55,7 @@
       "startDate": "2020",
       "endDate": "2021",
       "tech": ["Rails", "React", "Python", "AWS", "PostgreSQL", "Redis"],
-      "highlights": ["Built a mechanical turk style transcription marketplace supporting 10k+ daily users performing manual transcription, transcript quality grading, and annotation tagging tasks.", "Developed a data processing pipeline that transformed raw audio into transcribed and tagged text across multiple processing stages.", "Built the customer-facing review platform for call center managers to view transcripts, review annotation labels, and provide coaching feedback.", "Developed multiple customer integrations that imported data from external partners into the processing pipeline."],
+      "highlights": ["Built a Mechanical Turk-style transcription marketplace supporting 10k+ daily users performing manual transcription, transcript quality grading, and annotation tagging tasks.", "Developed a data processing pipeline that transformed raw audio into transcribed and tagged text across multiple processing stages.", "Built the customer-facing review platform for call center managers to view transcripts, review annotation labels, and provide coaching feedback.", "Developed multiple customer integrations that imported data from external partners into the processing pipeline."],
       "summary": "Built data collection platforms, processing pipelines, and customer-facing tools for a voice analytics startup.",
       "location": "San Francisco Bay Area"
     },
@@ -64,7 +64,7 @@
       "position": "Software Engineer",
       "startDate": "2017",
       "endDate": "2020",
-      "tech": ["C#", ".NET", ".NET Core", "Angular", "React", "Python", "SQLServer", "Redis"],
+      "tech": ["C#", ".NET", ".NET Core", "Angular", "React", "Python", "SQL Server", "Redis"],
       "highlights": ["Built a .NET Core authentication microservice replacing a legacy library, supporting 10k+ requests/sec across all web applications.", "Implemented SAML SSO for the flagship website, used internally and by multiple clients.", "Migrated document storage from a distributed file system to blob storage with failover replication, serving all internal and client-uploaded documents."],
       "summary": "Platform Engineering team building shared infrastructure used by development teams across the company: REST API templates, document storage, authentication services, and permissions APIs.",
       "location": "Kennett Square, Pennsylvania"
@@ -75,8 +75,8 @@
       "startDate": "2016",
       "endDate": "2017",
       "tech": ["Ruby", "C#", "SpecFlow", "RSpec", "Selenium", "Angular", "MongoDB"],
-      "highlights": ["Collaboratively lead a project to create an internal test dashboard that aggregated every software team's test results into a single platform. The platform allowed users to view their test results including screenshots of failed UI tests and re-run the tests, no matter the test runner, directly from the platform.", "Wrote automated acceptance/regression tests in C# and Ruby to confirm the software’s functionality daily."],
-      "summary": "Helped guide a small team of developers in creating the correct software for complex hedge accounting situations. Learned the hedge accounting system and constantly asked pointed questions to help guide the team’s thinking.",
+      "highlights": ["Collaboratively led a project to create an internal test dashboard that aggregated every software team's test results into a single platform. Users could view their test results, including screenshots of failed UI tests, and re-run the tests directly from the platform, no matter the test runner.", "Wrote automated acceptance/regression tests in C# and Ruby to confirm the software's functionality daily."],
+      "summary": "Helped a small team of developers build the right software for complex hedge accounting situations. Learned the accounting system and asked pointed questions to guide the team's thinking.",
       "location": "Greater Philadelphia Area"
     }
   ],
@@ -84,10 +84,10 @@
   "education": [],
   "awards": [
     {
-      "title": "Gold Medal of Achievement (Eagle Scout)",
+      "title": "Gold Medal of Achievement",
       "date": "2013",
       "awarder": "Royal Rangers",
-      "summary": "Earned the Gold Medal of Achievement in Royal Rangers, a program that mirrors boy scouts. The GMA has all the same requirements as the Eagle Scout Award."
+      "summary": "Earned the Gold Medal of Achievement in Royal Rangers, a program that mirrors the Boy Scouts."
     }
   ],
   "certificates": [],
